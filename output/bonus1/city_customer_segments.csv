@@ -1,0 +1,13 @@
+city,customer_segment,customers,orders,night_orders,gmv
+Bengaluru,Day + Night,2925,30522,9559,16663401.22
+Bengaluru,Day-only,10689,76102,0,43773302.33
+Bengaluru,Night-only,164,511,511,243472.74
+Gurugram,Day + Night,1492,15543,4919,8453486.07
+Gurugram,Day-only,5663,40909,0,23670449.13
+Gurugram,Night-only,91,320,320,146838.65
+Hyderabad,Day + Night,1480,15353,4793,8328348.12
+Hyderabad,Day-only,5625,40423,0,23270285.01
+Hyderabad,Night-only,80,268,268,125905.84
+Mumbai,Day + Night,2586,28146,8476,15332168.38
+Mumbai,Day-only,9389,68387,0,39395367.28
+Mumbai,Night-only,150,497,497,228181.43
