@@ -28,6 +28,14 @@ The purpose is to examine the effectiveness and viability of Zippto's delivery s
 | Microsoft Excel | Dashboard and data visualization |
 | Generative AI | Analytical assistance and validation |
 | Git & GitHub | Version control and project documentation |
+| Streamlit | Interactive web dashboard |
+| Plotly | Interactive data visualization |
+
+## Live Interactive Dashboard
+
+[Launch Zippto Night Owl Dashboard](https://bhavleen-zippto-analytics.streamlit.app/)
+
+The dashboard is publicly accessible and does not require login.
 
 ## Data Overview
 
@@ -77,7 +85,9 @@ The purpose is to examine the effectiveness and viability of Zippto's delivery s
 | Night Net Revenue | ₹33.37 Lakhs |
 | Night Contribution Margin | -₹6.32 Lakhs |
 | Night Contribution per Order | -₹21.52 |
-| Day Contribution per Order | ₹97.17 |.
+| Day Contribution per Order | ₹97.17 |
+- Public Streamlit Dashboard
+- Comprehensive Business Analytics Report
 
 Based on this data, it can be stated that although there is high customer demand for night delivery services; it is currently unprofitable because of high operating cost, as well as night-store fixed cost, respectively.
 
@@ -132,6 +142,20 @@ Below are the performance highlights:
 - Customer Behavior
 
 An overview of the business performance was provided via this dashboard to facilitate evidence based decision making.
+
+## Streamlit Dashboard
+
+The project includes a publicly deployed interactive
+Streamlit dashboard featuring:
+
+- Executive Overview
+- Night Profitability Analysis
+- Free-Delivery A/B Experiment
+- Customer Intelligence
+- FutureScope Forecasting
+- Interactive City and Date Filters
+- KPI Cards and Data Visualizations
+
 ## Bonus Summary
 
 ### Bonus 1: Customer Intelligence
@@ -189,6 +213,8 @@ pip install pandas numpy duckdb scipy openpyxl
 ```bash
 pip install pandas numpy duckdb scipy openpyxl
 ```
+pip install -r streamlit_dashboard/requirements.txt
+streamlit run streamlit_dashboard/app.py
 
 Place datasets in the correct directories in the project folder and run the analysis scripts in numerical order.  
 
