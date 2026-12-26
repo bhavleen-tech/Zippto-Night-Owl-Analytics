@@ -1,0 +1,15 @@
+{
+  "source": "Official Zippto Night Owl v1.1 + cleaned orders_with_economics workbook",
+  "start": "2026-09-28",
+  "end": "2026-11-22",
+  "night_enabled_stores": 16,
+  "assigned_customers": 42000,
+  "post_launch_orders": 173726,
+  "day_orders": 144383,
+  "night_orders": 29343,
+  "post_launch_customers": 37580,
+  "night_customers": 8968,
+  "repeat_night_customers": 7687,
+  "night_cost_per_store_per_night": 2300.0,
+  "all_period_delivered_orders": 316981
+}

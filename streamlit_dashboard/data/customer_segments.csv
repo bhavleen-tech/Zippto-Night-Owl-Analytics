@@ -1,0 +1,4 @@
+segment,customers,orders,night_orders,repeat_night,gmv,net_revenue
+Day + Night,7740,56172,25330,6641,29774540.92,7168425.8072
+Day only,28612,113541,0,0,65337998.5,15783041.487
+Night only,1228,4013,4013,1046,1891266.02,452379.0354
